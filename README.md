@@ -1,0 +1,2 @@
+# Genetic-diversity-of-isoniazid-resistant-rifampicin-susceptible-M-tuberculosis-in-Ethiopia
+This repository contains code and data for analyzing the genetic diversity of isoniazid-resistant tuberculosis (Hr-TB) compared to multidrug-resistant TB (MDR-TB) in Ethiopia. It includes tools for quality control, variant calling, mutation annotation, phylogenetic analysis, and geospatial mapping based on WGS data from 3rd round DRS the survey.
